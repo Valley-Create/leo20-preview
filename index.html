@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leo20 | 20 Years of Leonardo Hotels</title>
+<meta name="description" content="20 Years of Leonardo Hotels">
+<meta name="theme-color" content="#DB0748">
+<link rel="icon" href="assets/logos/leo20-red.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/MarkPro-Bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=20261213wave3">
+</head>
+<body>
+<!--
+  Leo20 anniversary page, refined redesign (local build, round 1).
+  Layout: Marquee Hero (full-bleed media) + N12 glass rail docked under the hero + editorial chapters + pinned passport chapter.
+  Copy, content and order follow the client's Version A exactly. Bracketed placeholders are kept as written.
+-->
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero__media" aria-hidden="true">
+    <!-- Still poster underneath (also the reduced-motion view). The seamless 16:9 loop plays on top. Mobile-specific source comes after desktop approval. -->
+    <picture class="hero__still">
+      <source media="(max-width: 767px)" srcset="assets/video/leo20-hero-desktop-poster-1200.webp">
+      <img src="assets/video/leo20-hero-desktop-poster.webp" alt="" fetchpriority="high">
+    </picture>
+    <video class="hero__video" id="heroVideo" muted playsinline loop preload="none"
+      data-desktop-mp4="assets/video/leo20-hero-desktop.mp4" data-desktop-webm="assets/video/leo20-hero-desktop.webm"></video>
+    <div class="hero__shade"></div>
+  </div>
+
+  <div class="hero__content">
+    <img class="hero__logo" src="assets/logos/leo20-red.png" alt="Leonardo Hotels 20 years" width="500" height="500">
+    <h1 class="hero__title"><span class="line"><span>20 Years of</span></span> <span class="line"><span>Leonardo Hotels</span></span></h1>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="#leo-infographic">Start the journey</a>
+      <a class="btn btn--ghost-light" href="#play-win">Play &amp; win a stay</a>
+    </div>
+  </div>
+</header>
+
+<!-- GLASS MENU: docked over the bottom edge of the hero, sticky after scrolling past -->
+<nav class="glassnav" id="glassnav" aria-label="Page">
+  <div class="glassnav__inner">
+    <a class="glassnav__mark" href="#top" aria-label="Back to top"><img src="assets/logos/leo20-red.png" alt=""></a>
+    <div class="glassnav__links">
+      <a href="#our-story" class="is-active">Our story</a>
+      <a href="#leo-infographic">The journey</a>
+      <a href="#our-people">People</a>
+      <a href="#play-win">Play &amp; win</a>
+      <a href="#inspiration">Inspiration</a>
+    </div>
+    <span class="glassnav__ink" aria-hidden="true"></span>
+  </div>
+</nav>
+
+<a href="#top" class="upskip" id="upskip" data-upskip>↑ Skip to top</a>
+
+<main>
+
+<!-- OUR STORY -->
+<section id="our-story" class="story">
+  <div class="wrap story__grid">
+    <div class="story__head">
+      <span class="kicker reveal">OUR STORY</span>
+      <h2 class="h-display reveal">20 Years of experiences</h2>
+    </div>
+    <div class="story__body">
+      <p class="lede reveal">Twenty years ago, we opened our doors with one simple idea: make every stay easy, warm and personal. Since then, one brand has grown into a family of six, from Leonardo Royal to NYX and our newest member, Leonardo Smart.<br>We've gone from the early days of online booking to booking with a tap, and from good intentions to a clear plan for a greener future.<br><br>Explore our story, and play along. Here's to the next 20 years!</p>
+    </div>
+    <figure class="story__inset" aria-hidden="true"><img src="assets/img/story-terrace-spritz.jpg" alt="" loading="eager" width="900" height="675"></figure>
+    <figure class="story__photo reveal-clip">
+      <img src="assets/img/story-opt-1-city-view.jpg" alt="" loading="lazy" data-parallax="8">
+    </figure>
+  </div>
+</section>
+
+<!-- 20 YEARS AT A GLANCE -->
+<section class="glance" aria-labelledby="glance-title">
+  <div class="glance__ring" aria-hidden="true"><img src="assets/logos/20-ring.png" alt=""></div>
+  <div class="wrap">
+    <span class="kicker kicker--on-red reveal">20 YEARS AT A GLANCE</span>
+    <h3 id="glance-title" class="glance__title reveal">From one hotel in Nuremberg to a family of six brands across Europe, and counting</h3>
+    <ol class="glance__stats">
+      <li class="stat reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v30H6zM6 18h36M15 6v8M33 6v8"/></svg>
+        <div class="stat__num" data-count="2007" data-plain>2007</div>
+        <div class="stat__label">first hotel in Nuremberg</div>
+      </li>
+      <li class="stat reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V8h18v34M28 18h10v24M6 42h36M15 14h4M15 22h4M15 30h4M33 26h1M33 33h1"/></svg>
+        <div class="stat__num" data-count="140" data-suffix="+">140+</div>
+        <div class="stat__label">hotels in Europe</div>
+      </li>
+      <li class="stat reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42s-12-12-12-21a12 12 0 0 1 24 0c0 9-12 21-12 21z"/><circle cx="24" cy="21" r="4"/></svg>
+        <div class="stat__num" data-count="55">55</div>
+        <div class="stat__label">destinations</div>
+      </li>
+      <li class="stat reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38V14M6 30h36v8M6 24h12a4 4 0 0 1 4 4v2M22 22h14a6 6 0 0 1 6 6v2"/><circle cx="12" cy="19" r="3"/></svg>
+        <div class="stat__num" data-count="22000" data-suffix="+" data-sep>22,000+</div>
+        <div class="stat__label">rooms</div>
+      </li>
+      <li class="stat reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l18 9-18 9-18-9zM6 24l18 9 18-9M6 33l18 9 18-9"/></svg>
+        <div class="stat__num" data-count="6">6</div>
+        <div class="stat__label">brands in one family</div>
+      </li>
+    </ol>
+    <span class="pm-cta pm-cta--glance reveal"><a class="btn btn--light btn--arrow" href="#play-win">How many countries? Play the map game →</a></span>
+  </div>
+</section>
+
+<!-- THE JOURNEY -->
+<section id="leo-infographic" class="journey">
+
+  <!-- Chapter opening, pinned: the passport opens as you scroll -->
+  <div class="pp-intro" id="ppIntro">
+    <div class="pp-intro__stage">
+      <div class="pp-intro__head">
+        <span class="kicker">20 YEARS IN ONE PASSPORT</span>
+        <h2 class="h-display">The Leonardo Hotels Journey</h2>
+      </div>
+
+      <div class="pp-slot" id="ppSlot">
+      <div class="pp-book" id="ppBook">
+        <button class="pp-book__hit" id="ppOpen" aria-label="Open the passport"></button>
+        <!-- right-hand stamp page (revealed when the data page turns) -->
+        <div class="pp-page pp-page--visa" aria-hidden="true">
+          <div class="pp-meta"><span>VISAS · YOUR STAMPS</span><span>2007 - 2027</span></div>
+          <div class="pp-visa__slots" id="passSlots"></div>
+          <div class="pp-game pp-game--r">
+            <div class="pp-meta"><span></span><span id="gMetaR"></span></div>
+            <button class="g-close" id="gClose" type="button" aria-label="Close passport">×</button>
+            <div class="g-opts" id="gOpts"></div>
+            <p class="g-wrong" id="gWrong" hidden>Not quite - try again.</p>
+            <div class="g-done" id="gDone" hidden><div class="g-stamp" id="gStamp"></div><p class="g-answer" id="gAnswer"></p></div>
+            <button class="btn btn--red btn--block g-cont" id="gCont" type="button" hidden>CONTINUE THE JOURNEY ↓</button>
+            <button class="g-skip" id="gSkip" type="button">Skip this question</button>
+          </div>
+          <div class="pp-mrz">LEO2007NUE&lt;&lt;22C142D332H&lt;&lt;&lt;&lt;&lt;20</div>
+        </div>
+        <!-- the turning leaf: front = data page (PAGE 01), back = year page -->
+        <div class="pp-leaf" id="ppLeaf">
+        <div class="pp-page pp-page--bio" id="ppBio">
+          <div class="pp-meta"><span>LEONARDO HOTELS · PASSPORT</span><span>PAGE 01</span></div>
+          <div class="pp-bio">
+            <img src="assets/logos/leo20-red.png" alt="Leonardo Hotels 20 years logo" class="pp-bio__logo">
+            <dl class="pp-bio__fields">
+              <div><dt>NAME</dt><dd>LEONARDO HOTELS</dd></div>
+              <div><dt>DATE · PLACE OF BIRTH</dt><dd>2007 · NUREMBERG</dd></div>
+              <div><dt>FAMILY</dt><dd>6 BRANDS</dd></div>
+            </dl>
+          </div>
+          <div class="trio trio--paper">
+            <div><b>22</b><span>countries</span></div>
+            <div><b>142</b><span>destinations</span></div>
+            <div><b>332</b><span>hotels</span></div>
+          </div>
+          <p class="pp-bio__text">Scroll down and travel with your passport through 20 years. At every border control, open it, answer a question and collect your entry stamp.</p>
+          <div class="pp-mrz">P&lt;EURLEONARDO&lt;&lt;HOTELS&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>LEO2007NUE&lt;&lt;22C142D332H&lt;&lt;&lt;&lt;&lt;20</div>
+        </div>
+        <div class="pp-page pp-page--year" aria-hidden="true">
+          <img src="assets/logos/leo20-red.png" alt="" class="pp-year__logo">
+          <span class="pp-year__num" id="passYear">2007</span>
+          <div class="pp-game pp-game--l">
+            <div class="pp-meta"><span id="gMetaL"></span></div>
+            <h4 class="g-title" id="gTitle"></h4>
+            <span class="g-kicker" id="gKicker"></span>
+            <p class="g-q" id="gQ"></p>
+            <p class="g-hint" id="gHint" hidden>Hint: Keep travelling and they'll keep living.</p>
+          </div>
+        </div>
+        </div>
+        <div class="pp-flutter" id="ppFlutter" aria-hidden="true"></div>
+        <!-- cover -->
+        <div class="pp-cover" id="ppCover" aria-hidden="true">
+          <div class="pp-cover__front">
+            <span class="pp-cover__word">PASSPORT</span>
+            <img src="assets/logos/20-ring.png" alt="">
+            <svg class="pp-cover__chip" viewBox="0 0 44 28"><rect x="1.5" y="1.5" width="41" height="25" rx="3"/><rect x="1.5" y="11" width="41" height="6" class="f"/><circle cx="22" cy="14" r="5.5"/></svg>
+          </div>
+          <div class="pp-cover__back"></div>
+        </div>
+      </div>
+      </div>
+
+      <div class="pp-intro__copy">
+        <span class="pp-intro__tap">TAP THE PASSPORT TO OPEN IT</span>
+        <span class="pp-intro__big">20 years. Countless stories. One passport.</span>
+        <p>Since 2007, millions of guests have checked in with us. Now it's your turn to travel through our story. <span class="tease">Answer at every border control to collect your 5 stamps.</span></p>
+        <div class="tease-stamps" aria-hidden="true"><i>01</i><i>02</i><i>03</i><i>04</i><i>05</i></div>
+        <span class="pp-intro__hint">SCROLL TO TRAVEL THROUGH TIME ↓</span>
+      </div>
+      <!-- shown once the journey is finished or skipped: the long journey folds into this band -->
+      <div class="journey__band" id="journeyBand">
+        <div class="band__pass" id="bandPass" aria-hidden="true"></div>
+        <div class="band__stamps" id="bandStamps" aria-label="Stamps collected"></div>
+        <button class="btn btn--red band__replay" id="replayJourney" type="button">Replay journey</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky progress rail with skip affordance -->
+  <div class="rail" id="rail" aria-label="Journey progress">
+    <div class="rail__inner">
+      <img src="assets/logos/leo20-red.png" alt="" class="rail__logo">
+      <span class="rail__year" id="railYear" aria-live="polite">2007</span>
+      <div class="rail__track" aria-hidden="true"><span class="rail__fill" id="railFill"></span></div>
+      <div class="rail__dots" id="railDots" aria-label="Stamps collected"></div>
+      <a href="#top" class="rail__up" data-upskip>↑ Skip to top</a>
+      <a href="#after-info" class="rail__skip" data-skip>Skip the journey ↓</a>
+    </div>
+  </div>
+
+  <div class="route wrap" id="leoRoute">
+    <div class="route__bg" id="routeBg" aria-hidden="true"></div>
+    <!-- Desktop: the passport from the intro docks here and travels with you (same element, positioned by site.js) -->
+    <aside class="route__pass" aria-hidden="true"><div class="pass-dock" id="passDock"></div></aside>
+
+    <ol class="route__stops">
+      <li class="route__line" aria-hidden="true"><span class="route__done" id="routeDone"></span></li>
+
+      <!-- b0 -->
+      <li class="stop" data-year="2007">
+        <div class="card card--text reveal">
+          <h3 class="h-chapter">20 years of growth</h3>
+          <p>It all started with one postcard from Nuremberg. Today, our postcard collection stretches across Europe.</p>
+          <div class="trio"><div><b data-count="22">22</b><span>countries</span></div><div><b data-count="142">142</b><span>destinations</span></div><div><b data-count="332">332</b><span>hotels</span></div></div>
+        </div>
+      </li>
+
+      <!-- b1..b7 postcards -->
+      <li class="stop stop--card" data-year="2007" data-label="2007" data-wave="join">
+        <article class="postcard postcard--r">
+          <div class="postcard__img"><img src="assets/img/nuremberg.jpg" alt="Nuremberg" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Nuremberg</span><span class="postcard__yr">2007</span></div>
+          <p class="postcard__line">Where it all began.</p>
+          <span class="postmark" data-pm="2007"></span>
+        </article>
+      </li>
+      <li class="stop stop--card" data-year="2012" data-label="2012" data-wave="join">
+        <article class="postcard postcard--l">
+          <div class="postcard__img"><img src="assets/img/vienna-budapest.jpg" alt="Vienna & Budapest" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Vienna &amp; Budapest</span><span class="postcard__yr">2012</span></div>
+          <p class="postcard__line">Our first steps beyond Germany.</p>
+          <span class="postmark" data-pm="2012"></span>
+        </article>
+      </li>
+      <li class="stop stop--card" data-year="2015" data-label="2015" data-wave="break">
+        <article class="postcard postcard--r">
+          <div class="postcard__img"><img src="assets/img/milan-madrid-london.jpg" alt="Milan, Madrid, London" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Milan, Madrid, London</span><span class="postcard__yr">2015</span></div>
+          <p class="postcard__line">Ciao, hola, hello!</p>
+          <span class="postmark" data-pm="2015"></span>
+        </article>
+      </li>
+      <li class="stop stop--card" data-year="2016" data-label="2016" data-wave="join">
+        <article class="postcard postcard--l">
+          <div class="postcard__img"><img src="assets/img/amsterdam.jpg" alt="Amsterdam" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Amsterdam</span><span class="postcard__yr">2016</span></div>
+          <p class="postcard__line">Our first home on the canals.</p>
+          <span class="postmark" data-pm="2016"></span>
+        </article>
+      </li>
+      <li class="stop stop--card" data-year="2017" data-label="2017" data-wave="join">
+        <article class="postcard postcard--r">
+          <div class="postcard__img"><img src="assets/img/warsaw-prague.jpg" alt="Warsaw & Prague" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Warsaw &amp; Prague</span><span class="postcard__yr">2017</span></div>
+          <p class="postcard__line">Eastward bound.</p>
+          <span class="postmark" data-pm="2017"></span>
+        </article>
+      </li>
+      <li class="stop stop--card" data-year="2018" data-label="2017-18" data-wave="join">
+        <article class="postcard postcard--l">
+          <div class="postcard__img"><img src="assets/img/dublin-manchester.jpg" alt="Dublin & Manchester" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Dublin &amp; Manchester</span><span class="postcard__yr">2017-18</span></div>
+          <p class="postcard__line">UK hotels join the family.</p>
+          <span class="postmark" data-pm="2017"></span>
+        </article>
+      </li>
+      <li class="stop stop--card" data-year="2023" data-label="2023" data-wave="break">
+        <article class="postcard postcard--r">
+          <div class="postcard__img"><img src="assets/img/paris.jpg" alt="Paris" loading="lazy"></div>
+          <div class="postcard__cap"><span class="postcard__city">Paris</span><span class="postcard__yr">2023</span></div>
+          <p class="postcard__line">Our first French address, near the Opera.</p>
+          <span class="postmark" data-pm="2023"></span>
+        </article>
+      </li>
+
+      <!-- b8 big number moment -->
+      <li class="stop stop--wide" data-year="2026" data-wave="join">
+        <div class="bignum reveal">
+          <span class="kicker kicker--on-red">BIG NUMBER MOMENT</span>
+          <div class="bignum__row">
+            <div><b data-count="65">65</b><span>hotels after 10 years</span></div>
+            <div><b data-count="150">150</b><span>hotels after 11 years</span></div>
+            <div><b data-count="332">332</b><span>hotels today</span></div>
+          </div>
+        </div>
+      </li>
+
+      <!-- b9 New York -->
+      <li class="stop stop--wide" data-year="NEXT" data-label="NEXT" data-wave="join">
+        <article class="nyc reveal-clip">
+          <div class="nyc__img"><img src="assets/img/new-york.jpg" alt="New York" loading="lazy" data-parallax="10"></div>
+          <span class="nyc__tag">GREETINGS FROM NEW YORK</span>
+          <p class="nyc__text">Europe is home, but the world is calling. Greetings from New York, coming soon.</p>
+        </article>
+      </li>
+
+      <!-- b10 border 1 -->
+      <li class="stop stop--cp" data-year="2026" data-cp="1" data-wave="break"></li>
+
+      <!-- b11 brands -->
+      <li class="stop" data-year="2026">
+        <div class="card card--text reveal">
+          <h3 class="h-chapter">20 years of experience</h3>
+          <p>Like every family, ours has different characters. Meet them.</p>
+          <ul class="brands" id="brands"></ul>
+        </div>
+      </li>
+
+      <!-- b12 border 2 -->
+      <li class="stop stop--cp" data-year="2026" data-cp="2"></li>
+
+      <!-- b13 suitcases -->
+      <li class="stop" data-year="2025">
+        <div class="card card--text reveal">
+          <h3 class="h-chapter">20 years of hospitality</h3>
+          <p>Whatever brings you here, we've packed something for you.</p>
+        </div>
+        <div class="cases">
+          <div class="case reveal" data-tone="black">
+            <button class="case__stage" type="button" aria-expanded="false" aria-label="The business trip">
+              <img class="case__img case__img--closed" src="assets/img/suitcases/case-black-closed.webp" alt="">
+              <img class="case__img case__img--open" src="assets/img/suitcases/case-black-open.webp" alt="" aria-hidden="true">
+              <span class="case__objs" aria-hidden="true"><img class="case__obj" src="assets/img/suitcases/obj-folder.webp" alt="" style="--x:-23%;--y:-33%;--r:-9deg;--s:1.0"><img class="case__obj" src="assets/img/suitcases/obj-wine.webp" alt="" style="--x:23%;--y:-38%;--r:7deg;--s:0.86"></span>
+            </button>
+            <div class="case__copy">
+              <span class="case__stickers sr-only"><i>PARIS</i> <i>WIEN</i> <i>AMSTERDAM</i></span>
+              <span class="case__title">The business trip</span>
+              <span class="case__line">Meeting and event spaces around Europe</span>
+              <span class="case__tag">LEONARDO · SINCE 2007</span>
+              <span class="case__hint" data-open="Tap to close" data-closed="Tap to open">Tap to open</span>
+            </div>
+          </div>
+          <div class="case reveal" data-tone="white">
+            <button class="case__stage" type="button" aria-expanded="false" aria-label="The beach holiday">
+              <img class="case__img case__img--closed" src="assets/img/suitcases/case-white-closed.webp" alt="">
+              <img class="case__img case__img--open" src="assets/img/suitcases/case-white-open.webp" alt="" aria-hidden="true">
+              <span class="case__objs" aria-hidden="true"><img class="case__obj" src="assets/img/suitcases/obj-hat.webp" alt="" style="--x:-23%;--y:-33%;--r:-8deg;--s:1.02"><img class="case__obj" src="assets/img/suitcases/obj-cocktail.webp" alt="" style="--x:24%;--y:-38%;--r:7deg;--s:0.84"></span>
+            </button>
+            <div class="case__copy">
+              <span class="case__stickers sr-only"><i>PARIS</i> <i>WIEN</i> <i>AMSTERDAM</i></span>
+              <span class="case__title">The beach holiday</span>
+              <span class="case__line">Sea, sun and fun</span>
+              <span class="case__tag">LEONARDO · SINCE 2007</span>
+              <span class="case__hint" data-open="Tap to close" data-closed="Tap to open">Tap to open</span>
+            </div>
+          </div>
+          <div class="case reveal" data-tone="red">
+            <button class="case__stage" type="button" aria-expanded="false" aria-label="The city breaks">
+              <img class="case__img case__img--closed" src="assets/img/suitcases/case-red-closed.webp" alt="">
+              <img class="case__img case__img--open" src="assets/img/suitcases/case-red-open.webp" alt="" aria-hidden="true">
+              <span class="case__objs" aria-hidden="true"><img class="case__obj" src="assets/img/suitcases/obj-taxi.webp" alt="" style="--x:-29%;--y:-30%;--r:-6deg;--s:0.95"><img class="case__obj" src="assets/img/suitcases/obj-sunglasses.webp" alt="" style="--x:0%;--y:-42%;--r:4deg;--s:0.76"><img class="case__obj" src="assets/img/suitcases/obj-bag.webp" alt="" style="--x:29%;--y:-32%;--r:8deg;--s:0.84"></span>
+            </button>
+            <div class="case__copy">
+              <span class="case__stickers sr-only"><i>PARIS</i> <i>WIEN</i> <i>AMSTERDAM</i></span>
+              <span class="case__title">The city breaks</span>
+              <span class="case__line">Hidden gems in the best locations</span>
+              <span class="case__tag">LEONARDO · SINCE 2007</span>
+              <span class="case__hint" data-open="Tap to close" data-closed="Tap to open">Tap to open</span>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- b14 highlight -->
+      <li class="stop" data-year="2025">
+        <div class="highlight reveal">
+          <span class="kicker kicker--line">HIGHLIGHT</span>
+          <span class="highlight__title">When history checks in with us</span>
+          <div class="labels">
+            <div class="label label--black"><span class="label__name">The Midland</span><span class="label__city">MANCHESTER</span></div>
+            <div class="label label--red"><span class="label__name">Badischer Hof</span><span class="label__city">BADEN-BADEN</span></div>
+          </div>
+        </div>
+      </li>
+
+      <!-- b15 border 3 -->
+      <li class="stop stop--cp" data-year="2025" data-cp="3"></li>
+
+      <!-- b16 progress -->
+      <li class="stop" data-year="2006">
+        <div class="card card--text reveal">
+          <h3 class="h-chapter">20 years of progress</h3>
+          <p>From click to tap to greener stays. We've grown up, and so has the way we take care of the planet.</p>
+          <div class="devices">
+            <figure class="device device--desk" data-link="1"><div class="device__bar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><div class="device__screen ph">[First website]</div><figcaption><b>01</b>CLICK</figcaption></figure>
+            <figure class="device device--phone" data-link="2"><div class="device__screen ph">[Mobile site]</div><figcaption><b>02</b>TAP</figcaption></figure>
+            <figure class="device device--leaf" data-link="3"><div class="device__screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-9 0-15 4-15 11 0 1.6.5 3 1.3 4.2L4 21.5 5.5 23l2.3-2.3c1.2.8 2.6 1.3 4.2 1.3 7 0 8-9 8-18z"/></svg></div><figcaption><b>03</b>GREENER</figcaption></figure>
+          </div>
+          <!-- the timeline belongs to the visuals above: rows carry the same 01 / 02 / 03 (Valley, 13 Dec) -->
+          <ol class="timeline timeline--linked">
+            <li data-link="1"><span class="timeline__y is-ph">[2006-2010]</span><span>Our first website looked like this</span><b class="timeline__tag">01 · Click</b></li>
+            <li data-link="2"><span class="timeline__y is-ph">[2027]</span><span>Our current website took a big step forward</span><b class="timeline__tag">02 · Tap</b></li>
+            <li data-link="3"><span class="timeline__y">2023</span><span>ESG strategy launched</span><b class="timeline__tag">03 · Greener</b></li>
+            <li data-link="3"><span class="timeline__y">2025</span><span>Paperless check-in</span><b class="timeline__tag">03 · Greener</b></li>
+            <li data-link="3"><span class="timeline__y">2040</span><span>Net zero</span><b class="timeline__tag">03 · Greener</b></li>
+          </ol>
+        </div>
+      </li>
+
+      <!-- b18 border 4 -->
+      <li class="stop stop--cp" data-year="2040" data-cp="4"></li>
+
+      <!-- b19 advantages -->
+      <li class="stop" data-year="2010">
+        <div class="card card--text reveal">
+          <h3 class="h-chapter">20 years of advantages</h3>
+          <p>Some guests come back again and again. Since 2010, AdvantageCLUB has said thank you.</p>
+          <div class="acards" aria-label="AdvantageCLUB cards, Silver and Red">
+            <div class="acard acard--silver">
+              <div class="acard__body">
+                <img class="acard__art" src="assets/img/advantage-cards/silver-art.webp" alt="" loading="lazy">
+                <img class="acard__mark" src="assets/logos/advantageclub.png" alt="Leonardo AdvantageClub">
+                <p class="acard__tier">SILVER</p>
+                <p class="acard__name">Your Name</p>
+                <span class="acard__sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="acard acard--red">
+              <div class="acard__body">
+                <img class="acard__art" src="assets/img/advantage-cards/red-art.webp" alt="" loading="lazy">
+                <img class="acard__mark" src="assets/logos/advantageclub.png" alt="Leonardo AdvantageClub">
+                <p class="acard__tier">RED</p>
+                <p class="acard__name">Your Name</p>
+                <span class="acard__sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- b20 timeline -->
+      <li class="stop" data-year="2019">
+        <div class="reveal">
+          <ol class="timeline timeline--red">
+            <li><span class="timeline__y">2010</span><span>Welcome greeting, points and a newspaper with your breakfast.</span></li>
+            <li><span class="timeline__y">2016</span><span>10% off your direct bookings.</span></li>
+            <li><span class="timeline__y">2019</span><span>Free nights with your points, no fees attached.</span></li>
+            <li><span class="timeline__y">Today</span><span>Many benefits and partnerships.</span></li>
+          </ol>
+          <p class="aside-note">Back in 2010, members got 1 hour of free internet. Today, Wi-Fi is of course free for everyone.</p>
+        </div>
+      </li>
+
+      <!-- b21 border 5 -->
+      <li class="stop stop--cp" data-year="2026" data-cp="5"></li>
+    </ol>
+  </div>
+
+  <!-- Your stamps -->
+  <div class="visas wrap" id="visas">
+    <div class="visas__page reveal">
+      <div class="pp-meta"><span>VISAS · YOUR STAMPS</span><span>2007 - 2027</span></div>
+      <div class="visas__grid" id="visaGrid"></div>
+    </div>
+    <div class="visas__copy">
+      <p class="reveal">You've collected <span id="stampCount">0</span> stamps. But one page is still empty… Something big is coming to AdvantageCLUB in 2027. Make sure you're on the list.</p>
+      <div class="visas__ctas reveal">
+        <a href="#" class="btn btn--red btn--block">JOIN ADVANTAGECLUB</a>
+        <a href="#" class="btn btn--outline btn--block">GET NOTIFIED FIRST</a>
+      </div>
+      <button class="textlink" id="resetJourney" type="button">Reset the Journey Experience</button>
+    </div>
+  </div>
+
+  <div class="journey__foot wrap">
+    <a href="#after-info" class="textlink" data-skip>Skip the journey ↓</a>
+    <a href="#" class="btn btn--red btn--sm">Download PDF</a>
+    <span class="journey__share">Share:</span>
+    <a href="#" class="iconbtn" aria-label="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg></a>
+    <a href="#" class="iconbtn" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/></svg></a>
+    <a href="#" class="iconbtn" aria-label="Share link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></a>
+  </div>
+</section>
+
+<!-- AFTER THE JOURNEY: member prices -->
+<section id="after-info" class="memberband">
+  <div class="memberband__img" aria-hidden="true"><img src="assets/img/member-opt-3-marble-lounge.jpg" alt="" loading="lazy" data-parallax="12"></div>
+  <div class="memberband__panel reveal">
+    <h3 class="h-section">Celebrate with member prices</h3>
+    <p>Join AdvantageCLUB <strong class="memberband__free">for free</strong> in seconds and unlock member-only rates.</p>
+    <a href="#" class="btn btn--light">Join AdvantageCLUB for free</a>
+  </div>
+</section>
+
+<!-- CLUB BENEFITS -->
+<section class="benefits">
+  <div class="wrap benefits__grid">
+    <div class="benefits__head">
+      <h2 class="h-display reveal">Enjoy exclusive benefits</h2>
+      <p class="reveal">Sign up once and enjoy member-only benefits wherever your journey takes you - it's free.</p>
+    </div>
+    <ul class="benefits__list">
+      <li class="reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="2"/><circle cx="17" cy="17" r="4"/><circle cx="31" cy="31" r="4"/><path d="M33 14L15 34"/></svg><span>-10% on all online bookings</span></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h30L23 26zM23 26v14M15 42h16M30 6l-4 8"/><circle cx="32" cy="5" r="3"/></svg><span>-15% on food and drinks in Restaurants and Bars (at selected hotels across Europe)</span></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36M10 42V34M17 42V30M24 42V26M31 42V20M38 42V14M8 28l10-8 7 4 15-14M34 10h6v6"/></svg><span>Free room upgrade - subject to availability</span></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 7"/></svg><span>Free late check-out upon request &amp; availability</span></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="9" r="4"/><circle cx="27" cy="14" r="3"/><circle cx="35" cy="8" r="2.5"/><path d="M4 32l8-4c3-1 5 0 8 1h7c2 0 2 3 0 3h-8M27 32l11-6c2-1 4 1 2 3L28 38c-2 1-4 2-7 2H12L4 42"/></svg><span>Collect points, Miles or BahnBonus points</span></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 18a28 28 0 0 1 38 0M11 25a19 19 0 0 1 26 0M17 32a10 10 0 0 1 14 0"/><circle cx="24" cy="38" r="2.5" class="f"/></svg><span>Free unlimited Wi-Fi</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- OUR PEOPLE -->
+<section id="our-people" class="people">
+  <div class="wrap people__grid">
+    <div class="people__copy">
+      <span class="kicker reveal">OUR PEOPLE</span>
+      <h2 class="h-display reveal">20 Faces of Leonardo</h2>
+      <p class="reveal">Behind every stay are the people who make it happen. One by one, meet 20 colleagues, from housekeeping and the front desk to our kitchens and head office, and hear what two decades of Leonardo mean to them.</p>
+      <a href="#" class="btn btn--red reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch on YouTube</a>
+    </div>
+    <a href="#" class="people__video reveal-clip">
+      <img src="assets/img/real-cologne-conference-1-2.jpg" alt="" loading="lazy" data-parallax="8">
+      <span class="people__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+      <span class="people__caption"><b>[IMAGE FROM THE HR FILE]</b><span>Clicking it opens the 20 Faces playlist on YouTube</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- PLAY & WIN: Pin the Map placeholder (game to be built by the client) -->
+<section id="play-win" class="pinmap" aria-label="Pin the Map game">
+  <div class="wrap pinmap__grid">
+    <div class="pinmap__copy">
+      <span class="kicker kicker--on-red reveal">PLAY &amp; WIN</span>
+      <h2 class="pm-title reveal"><span class="pm-title__main">Pin the Map</span><span class="sr-only">: </span><span class="pm-title__sub">How well do you know Leonardo Hotels?</span></h2>
+      <p class="reveal">You've got 10 seconds: tap every country where you can stay with us. Then join our monthly raffle for 2 nights for 2, breakfast included.</p>
+
+      <span class="pm-cta reveal" id="pmCta"><button class="btn btn--light" id="pmStart" type="button">Start the game</button></span>
+      <p class="pinmap__small reveal">Play as often as you like. One raffle entry per email each month. <a href="#">Terms &amp; conditions</a></p>
+    </div>
+    <div class="pinmap__map reveal">
+      <div class="pinmap__frame">
+        <div class="pm-hud" id="pmHud">
+          <div class="pm-hud__cell"><small>TIME</small><b id="pmTime">10.0</b></div>
+          <div class="pm-hud__cell pm-hud__cell--score"><small>SCORE</small><b><span id="pmScore">0</span><span class="pm-hud__total"> / 16</span></b></div>
+          <span class="pm-hud__bar" aria-hidden="true"><i id="pmBar"></i></span>
+        </div>
+        <div class="pm-timesup" id="pmTimesUp" hidden><span>Time's up!</span></div>
+        <svg viewBox="40 150 700 560" id="pmSvg" role="img" aria-label="Map of Europe"></svg>
+        <div class="pinmap__overlay" id="pmOverlay"><span>Press "Start the game" to begin</span></div>
+        
+      </div>
+      <ul class="pinmap__legend">
+        <li><i class="lg lg--ok"></i>Correct pin</li>
+        <li><i class="lg lg--bad"></i>Wrong pin</li>
+        <li><i class="lg lg--miss"></i>Missed (shown at the end)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- INSPIRATION -->
+<section id="inspiration" class="inspo">
+  <div class="wrap">
+    <span class="kicker reveal">INSPIRATION</span>
+    <h2 class="h-display reveal">Get inspired by the Leonardo world</h2>
+    <div class="inspo__grid">
+      <a href="#" class="post reveal">
+        <div class="post__img"><img src="assets/img/real-royal-superior.jpg" alt="" loading="lazy"><span class="ph-tag">[PREVIEW IMAGE]</span></div>
+        <span class="post__cat">[CATEGORY]</span>
+        <span class="post__title">[Blog post 1 title]</span>
+      </a>
+      <a href="#" class="post reveal">
+        <div class="post__img"><img src="assets/img/real-royal-cologne-conference.jpg" alt="" loading="lazy"><span class="ph-tag">[PREVIEW IMAGE]</span></div>
+        <span class="post__cat">[CATEGORY]</span>
+        <span class="post__title">[Blog post 2 title]</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <img src="assets/logos/leo20-white.png" alt="Leonardo Hotels 20 years" class="foot__logo">
+    <span>© Leonardo Hotels · Leo20 anniversary</span>
+  </div>
+</footer>
+
+<!-- Border control template (rendered 5 times by JS) -->
+<template id="tplCp">
+  <article class="border">
+    <span class="border__num" aria-hidden="true"></span>
+    <div class="border__text">
+      <span class="border__kicker"></span>
+      <span class="border__lock">Answer to continue your journey</span>
+      <div class="border__actions">
+        <button class="btn btn--light border__btn" type="button"></button>
+        <button class="textlink border__skip" type="button">Skip this question</button>
+      </div>
+    </div>
+    <div class="border__slot"></div>
+  </article>
+</template>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/ScrollToPlugin.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/site.js?v=20261213wave3"></script>
+</body>
+</html>
