@@ -763,8 +763,12 @@
       const v = ease(gameAnim.v);
       if (v > 0) {
         const gTop = navH() + 20, gH = vh - gTop - 24;
-        const sG = Math.min(vw * (mobile() ? .98 : .66) / (2 * W), gH / H, 1.32);
-        cx = lerp(cx, vw / 2, v); cy = lerp(cy, gTop + gH / 2, v); s = lerp(s, sG, v);
+        // narrow screens show ONE page (the stamp page with the question), centred; desktop shows the open spread
+        const single = !travelOn();
+        const sG = single ? Math.min(vw * .94 / W, gH / H, 1.08) : Math.min(vw * .66 / (2 * W), gH / H, 1.32);
+        const gx = single ? vw / 2 - W * sG / 2 : vw / 2;
+        cx = lerp(cx, gx, v);
+        cy = lerp(cy, gTop + gH / 2, v); s = lerp(s, sG, v);
         o = Math.max(o, v); tilt = lerp(tilt, 0, v); turned = true;
       }
       backdrop.style.opacity = String(v * .55);
@@ -852,7 +856,7 @@
     if (anim && hasGSAP) {
       const mm = gsap.matchMedia();
       mm.add('(max-width:1023px), (max-height:699px)', () => {
-        const tl2 = gsap.timeline({ scrollTrigger: { trigger: book, start: 'top 42%', end: 'top 2%', scrub: 1 } });
+        const tl2 = gsap.timeline({ scrollTrigger: { trigger: book, start: 'top 78%', end: 'top 22%', scrub: 1 } });
         tl2.fromTo(cover, { rotateY: 0, opacity: 1 }, { rotateY: -178, duration: 1, ease: 'power2.inOut' })
           .to(cover, { opacity: 0, duration: .2 }, .6)
           .to('.pp-intro__tap', { opacity: 0, duration: .2 }, 0);
