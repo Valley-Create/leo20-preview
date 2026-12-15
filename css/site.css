@@ -718,6 +718,10 @@ p{margin:0}
   .pp-book.is-game .pp-page--visa,.pp-book.is-game .pp-page--year{display:flex}
   .pp-book:not(.is-game) .pp-leaf{transform:none!important}
   .pp-book.is-game{position:fixed;left:0;top:0;margin:0;transform-origin:0 0}
+  .pp-book.is-game .pp-leaf{display:none}
+  .pp-book.is-game .pp-page--visa{justify-content:flex-start}
+  .pp-book.is-game .pp-page--visa .pp-game{height:auto;flex:none}
+  .pp-book.is-game .g-stamp{width:120px}
 }
 
 /* the winding route */

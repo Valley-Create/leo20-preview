@@ -811,7 +811,16 @@
     }
     ['wheel', 'touchmove'].forEach((ev) => window.addEventListener(ev, (e) => { if (G.n) e.preventDefault(); }, { passive: false }));
     window.addEventListener('keydown', (e) => { if (G.n && ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Home', 'End'].includes(e.key) && !(e.target.closest && e.target.closest('button'))) e.preventDefault(); });
+    /* phone only: the question sits on the stamp page with its answers, so the bio page must not cover it */
+    const gLeft = $('.pp-game--l'), gLeftHome = { parent: gLeft.parentElement, next: gLeft.nextElementSibling }, gRightHost = $('.pp-page--visa');
+    function gameOnPhone(on) {
+      const phone = window.matchMedia('not all and (min-width:1024px) and (min-height:700px)').matches;
+      if (!phone) return;
+      if (on) gRightHost.insertBefore(gLeft, $('.pp-game--r'));
+      else gLeftHome.parent.insertBefore(gLeft, gLeftHome.next);
+    }
     gameHooks.open = function () {
+      gameOnPhone(true);
       G.lastFocus = document.activeElement;
       G.openY = window.scrollY;
       book.classList.add('is-game');
@@ -824,7 +833,7 @@
     };
     gameHooks.close = function () {
       gsap.killTweensOf(gameAnim);
-      const finish = () => { lockScroll(false); G.n = 0; book.classList.remove('is-game'); book.removeAttribute('role'); book.removeAttribute('aria-modal'); book.removeAttribute('aria-label'); placeBook(); if (G.lastFocus && G.lastFocus.focus) G.lastFocus.focus({ preventScroll: true }); };
+      const finish = () => { gameOnPhone(false); lockScroll(false); G.n = 0; book.classList.remove('is-game'); book.removeAttribute('role'); book.removeAttribute('aria-modal'); book.removeAttribute('aria-label'); placeBook(); if (G.lastFocus && G.lastFocus.focus) G.lastFocus.focus({ preventScroll: true }); };
       if (hasGSAP && !RM) gsap.to(gameAnim, { v: 0, duration: .9, ease: 'none', onUpdate: placeBook, onComplete: finish });
       else { gameAnim.v = 0; finish(); }
     };
