@@ -128,10 +128,15 @@
     ['Leonardo Hotels', 'The all-rounder', 'assets/logos/brand-leonardo.png', '#DB0748'],
     ['Leonardo Royal', 'The elegant one', 'assets/logos/brand-royal.png', '#930E21'],
     ['Leonardo Boutique', 'The individualist', 'assets/logos/brand-boutique.png', '#5F6268'],
-    ['NYX Hotels', 'The artist', 'assets/logos/brand-nyx.png', '#000000'],
     ['Leonardo Limited Edition', 'The icon', 'assets/logos/brand-limited.png', '#FFFFFF'],
+    ['NYX Hotels', 'The artist', 'assets/logos/brand-nyx.png', '#000000'],
+    /* 6th member slot: PLACEHOLDER name and tagline until Valley confirms the brand name */
+    ['Master', 'The long-stay one', 'assets/logos/brand-master.png', '#F3EBD8'],
+    /* mystery member (Smart) always last; revealed by quiz step 2 */
     ['Leonardo Smart', 'The newcomer', 'assets/logos/brand-smart.png', '#E14719']
   ];
+  /* review switch for the three 7th-brand layouts: ?brands=a | b | c (pick one, then remove this line) */
+  const BRAND_LAYOUT = new URLSearchParams(location.search).get('brands') || 'd';
 
   const state = { r: {}, skip: {}, auto: {}, pick: {} };
   const got = (n) => !!state.r[n];
@@ -212,11 +217,14 @@
   const brandsUl = $('#brands');
   function renderBrands(reveal) {
     const smart = got(2);
+    brandsUl.dataset.layout = BRAND_LAYOUT;
     brandsUl.innerHTML = BRANDS.map((b, k) => {
-      const hidden = k === 5 && !smart;
-      const name = k === 5 ? (smart ? 'Leonardo Smart' : '???') : b[0];
-      const tag = k === 5 ? (smart ? 'The newcomer' : 'Answer below to reveal') : b[1];
-      return `<li class="brand${reveal && k === 5 && smart ? ' is-reveal' : ''}"><div class="brand__tile" style="background:${b[3]}">${hidden ? '<span class="brand__q">?</span>' : `<img src="${b[2]}" alt="${b[0]}" loading="lazy">`}</div><span class="brand__name">${name}</span><span class="brand__tag">${tag}</span></li>`;
+      const hidden = k === 6 && !smart;
+      const name = k === 6 ? (smart ? 'Leonardo Smart' : '???') : b[0];
+      const tag = k === 6 ? (smart ? 'The newcomer' : 'Answer below to reveal') : b[1];
+      const feature = k === 5 ? ' brand--feature' : '';
+      const light = b[3] === '#FFFFFF' ? ' brand__tile--light' : '';
+      return `<li class="brand${feature}${reveal && k === 6 && smart ? ' is-reveal' : ''}"><div class="brand__tile${light}" style="background:${b[3]}">${hidden ? '<span class="brand__q">?</span>' : `<img src="${b[2]}" alt="${b[0]}" loading="lazy">`}</div><div class="brand__text"><span class="brand__name">${name}</span><span class="brand__tag">${tag}</span></div></li>`;
     }).join('');
   }
 
@@ -955,4 +963,35 @@
     $$('[data-upskip]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); closeGame(); scrollToEl($('.glance'), -navH()); }));
   }
 
+})();
+
+/* 20 years at a glance: centre the arrow line on the THEN figure (Valley, 15 Dec) */
+(function alignGlanceArrow(){
+  const arrow = document.querySelector('.glance__arrow');
+  const num = document.querySelector('.glance__grp--then .stat__num');
+  if (!arrow || !num) return;
+  const place = () => {
+    const row = arrow.parentElement;
+    arrow.style.marginTop = '';
+    arrow.style.alignSelf = '';
+    const cols = getComputedStyle(row).gridTemplateColumns.split(' ').length;
+    if (cols < 3) return;
+    arrow.style.alignSelf = 'start';
+    arrow.style.marginTop = '0px';
+    const svg = arrow.querySelector('svg');
+    if (!svg) return;
+    const rowTop = row.getBoundingClientRect().top;
+    const nr = num.getBoundingClientRect();
+    const centre = nr.top - rowTop + nr.height / 2;
+    const ar = arrow.getBoundingClientRect();
+    const sr = svg.getBoundingClientRect();
+    const svgMid = (sr.top - ar.top) + sr.height / 2;
+    arrow.style.marginTop = Math.round(centre - svgMid) + 'px';
+  };
+  place();
+  setTimeout(place, 700);
+  setTimeout(place, 2500);
+  window.addEventListener('resize', place);
+  window.addEventListener('scroll', () => requestAnimationFrame(place), { passive: true });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
 })();
